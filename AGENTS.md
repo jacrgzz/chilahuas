@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Use the existing TanStack Start structure for the Chilahuas website and ordinary WhatsApp deep links for orders; messaging is customer-initiated and needs no account or service integration.
