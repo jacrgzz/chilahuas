@@ -8,5 +8,5 @@
 - [x] Añadir fuego tenue a títulos, botones centrados en mayúsculas y ambos teléfonos principales.
 - [x] Comprobar fuego, botones y teléfonos en computadora y celular.
 
-- [ ] Sustituir resplandor por clip de llamas reales y recuperar posiciones de CTA e icono flotante.
-- [ ] Comprobar reproducción, reacción al mouse y alineación en computadora y celular.
+- [x] Sustituir resplandor por clip de llamas reales y recuperar posiciones de CTA e icono flotante.
+- [x] Comprobar reproducción, reacción al mouse y alineación en computadora y celular.
